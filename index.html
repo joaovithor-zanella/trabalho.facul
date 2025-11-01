@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GameVerse — Portal de Jogos</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-root">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="Logo GameVerse" />
+        <span class="brand">GameVerse</span>
+      </a>
+
+      <button class="btn-hamburger" id="btnHamb" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li class="has-sub">
+            <a href="#" aria-haspopup="true">Categorias ▾</a>
+            <ul class="sub">
+              <li><a href="pages/acao.html">Ação</a></li>
+              <li><a href="pages/rpg.html">RPG</a></li>
+              <li><a href="pages/esportes.html">Esportes</a></li>
+            </ul>
+          </li>
+          <li><a href="pages/reviews.html">Reviews</a></li>
+          <li><a href="pages/contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="hero card">
+      <h1>Bem-vindo ao GameVerse</h1>
+      <p>Notícias, análises e lançamentos dos maiores jogos do momento. Fique por dentro do universo gamer!</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#destaques">Ver destaques</a>
+        <button class="btn outline" id="openModal">Assinar newsletter</button>
+      </div>
+    </section>
+
+    <section id="destaques" class="projects">
+      <h2>Destaques da Semana</h2>
+      <div class="cards">
+        <article class="card project-card">
+          <img src="images/cyberpunk.jpg" alt="CyberStrike">
+          <div class="card-body">
+            <h3>CyberStrike 2077</h3>
+            <p>Um shooter futurista com gráficos de última geração e jogabilidade intensa.</p>
+            <div class="tags">
+              <span class="badge">Ação</span><span class="badge">PC</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img src="images/rpg.webp" alt="Fantasy Realms">
+          <div class="card-body">
+            <h3>Fantasy Realms</h3>
+            <p>Explore mundos mágicos, colete tesouros e enfrente criaturas épicas neste RPG.</p>
+            <div class="tags">
+              <span class="badge">RPG</span><span class="badge">Multiplayer</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img src="images/futebol.jpg" alt="Super Goal!">
+          <div class="card-body">
+            <h3>Super Goal!</h3>
+            <p>Simulador de futebol com modo carreira e campeonatos online emocionantes.</p>
+            <div class="tags">
+              <span class="badge">Esportes</span><span class="badge">Console</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="sidebar card">
+      <h3>Inscreva-se</h3>
+      <form id="contactForm" novalidate>
+        <label>Email <input type="email" name="email" required /></label>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Cadastrar</button>
+        </div>
+      </form>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Fechar modal">&times;</button>
+      <h3>Assine a Newsletter</h3>
+      <p>Receba notícias e lançamentos direto no seu e-mail.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 GameVerse — Portal de Jogos.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

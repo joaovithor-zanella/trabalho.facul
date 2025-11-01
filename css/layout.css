@@ -1,0 +1,41 @@
+/* layout.css - tema de jogos */
+:root{
+  --color-primary: #9333ea;
+  --color-secondary: #22c55e;
+  --color-accent: #ef4444;
+  --color-dark: #0f172a;
+  --color-bg: #1e293b;
+  --color-card: #334155;
+  --neutral-100: #e2e8f0;
+  --white: #fff;
+
+  --fs-xxl: 2.25rem;
+  --fs-xl: 1.5rem;
+  --fs-lg: 1.125rem;
+  --fs-md: 1rem;
+  --fs-sm: 0.875rem;
+
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  --container-max: 1200px;
+}
+
+/* base layout */
+body{background:var(--color-bg);color:var(--neutral-100);font-family:'Orbitron',sans-serif}
+.container{width:calc(100% - 32px);max-width:var(--container-max);margin:auto;padding:var(--space-16)}
+
+.site-header{background:var(--color-dark);padding:var(--space-16) 0;border-bottom:2px solid var(--color-primary)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:var(--fs-xl);color:var(--color-primary)}
+
+.main-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--space-16)}
+.projects{grid-column:1/9}
+.sidebar{grid-column:9/-1}
+@media(max-width:991px){.projects,.sidebar{grid-column:1/-1}}
+
+.site-footer{background:var(--color-dark);text-align:center;padding:var(--space-16);margin-top:var(--space-32);border-top:1px solid var(--color-card)}

@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('openModal');const m=document.getElementById('modal');const c=document.getElementById('closeModal');b&&b.addEventListener('click',()=>m.setAttribute('aria-hidden','false'));c&&c.addEventListener('click',()=>m.setAttribute('aria-hidden','true'));});

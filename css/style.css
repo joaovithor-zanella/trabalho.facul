@@ -1,0 +1,4 @@
+/* style.css - ajustes visuais */
+.hero h1{font-size:var(--fs-xxl);color:var(--color-primary)}
+.hero p{font-size:var(--fs-md);color:var(--neutral-100)}
+.project-card img{width:100%;border-radius:8px;margin-bottom:var(--space-8)}
